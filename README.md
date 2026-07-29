@@ -662,7 +662,7 @@ Also confirm that the browser detects a fine pointer and that the component is n
 
 # Fluid Cursor Engine cho React
 
-> Đây là bản Tiếng Việt. [Quay lại bản English](#fluid-cursor-engine-for-react)
+> Đây là bản Tiếng Việt. [Back to English](#fluid-cursor-engine-for-react)
 
 Fluid Cursor Engine là một component React có thể tái sử dụng, dùng để tạo hiệu ứng chất lỏng tương tác đi theo vị trí con trỏ bằng WebGL2.
 
