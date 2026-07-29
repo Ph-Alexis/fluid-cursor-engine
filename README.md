@@ -1,3 +1,12 @@
+## Demo
+
+<p align="center">
+  <img
+    src="./FluidCursor/demo.gif"
+    width="900"
+    alt="Fluid Cursor Engine demo"
+  />
+</p>
 # Fluid Cursor Engine for React
 
 > English documentation. [Đọc bản Tiếng Việt](#fluid-cursor-engine-cho-react)
